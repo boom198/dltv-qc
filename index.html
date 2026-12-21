@@ -347,6 +347,83 @@ body.big main,body.big .hero .wrap{zoom:1.15}
 .good{margin-top:18px;border:3px solid #BFE6CF}.good .sh .n{background:var(--pass)}.good ul{margin:0;padding-left:22px;font-size:18px}.good li{margin:6px 0}
 .todo{border-color:#F3D27A}.todo .sh .n{background:var(--sunbg);font-size:20px}
 @media print{.tsz,.endbar,.fixbtn,.fixsub,.rv,#wcancel,.todo li button{display:none!important}.rvline{display:block;margin-top:8px;font-size:15px}.go.acts{display:none!important}}
+/* ===== v12 (22 ธ.ค.): หน้ามือถือใหม่ ===== */
+#allbtn{display:none}
+@media(min-width:641px){.mb{display:none!important}}
+.counts span span,.counts span:last-child:nth-child(odd)>span{padding:0;min-height:0;background:none}
+@media(max-width:640px){
+ .mb{display:inline}.dk{display:none!important}
+ .wrap{padding:0 16px}
+ .hero .wrap{padding-top:14px;padding-bottom:14px}
+ .hero::after{display:none}.hero::before{width:220px;height:220px;right:-70px;top:-130px}
+ .hero .badge,.hero .steps{display:none}
+ .hero h1{font-size:25px;line-height:1.3;padding-right:74px}
+ .hero p{font-size:18px;margin-top:4px;line-height:1.5}
+ body[data-step="2"] .hero p,body[data-step="3"] .hero p{display:none}
+ .tsz{position:absolute;right:16px;top:8px;margin:0;min-height:48px;min-width:58px;padding:4px 12px;font-size:20px}
+ main{padding-top:16px;padding-bottom:110px}
+ .card{padding:18px 16px;border-radius:20px}
+ body[data-step="3"] #dropcard{display:none}
+ .drop.big,#dropcard.compact .drop.big{flex-direction:column;min-height:0;padding:26px 14px 22px;gap:12px}
+ .drop.big svg,#dropcard.compact .drop.big svg{width:64px;height:64px}
+ .drop.big b,#dropcard.compact .drop.big b{display:block;width:100%;background:var(--sun);color:var(--ink);font-weight:700;font-size:22px;border-radius:16px;padding:15px 10px;box-shadow:0 5px 0 var(--sun2),inset 0 3px 0 #fff6}
+ #dropcard.compact .drop small{display:block}
+ .drop small{font-size:17px;line-height:1.6;margin-top:4px}.drop .sub{font-size:16px;margin-top:0}
+ details.add{margin-top:16px}
+ details.add>summary{font-size:18px;min-height:48px;line-height:1.45}
+ details.add>summary::after{content:"▾";margin-left:auto;color:var(--mintd);font-size:22px}details.add[open]>summary::after{content:"▴"}
+ details.add>summary .n{flex:none}
+ #work{padding:0}
+ .stage{transform:none;min-height:150px;margin-top:22px}
+ #wtiles,#wsub,.wtip{display:none!important}
+ .wsteps{flex-direction:column;align-items:flex-start;width:max-content;max-width:100%;margin:16px auto 10px;font-size:18px;gap:8px}
+ .wnow{font-size:20px;min-height:64px;margin:6px 0;line-height:1.5}
+ #wcancel,#wfast{width:100%;min-height:54px;font-size:18px}
+ #res{margin-top:0}
+ .verdict{gap:14px;justify-items:center}.vtext{width:100%;display:flex;flex-direction:column}
+ .light{padding:10px 18px;gap:14px}.light span{width:44px;height:44px}
+ .kicker,.vp,.meter{display:none}
+ .verdict h2{font-size:25px;line-height:1.4;text-align:center;margin:0}
+ .counts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px}
+ .counts span{flex-direction:column;justify-content:center;text-align:center;font-size:17px;line-height:1.35;padding:10px 6px;border-radius:16px;font-weight:600}
+ .counts span b{display:block;font-size:34px;line-height:1.15}
+ .counts>span:last-child:nth-child(odd){grid-column:1/-1}
+ .found{text-align:center;margin-top:10px;font-size:17px}.found .note{overflow-wrap:anywhere}
+ .fixbtn{min-height:48px;font-size:17px}
+ .disc{order:0;margin-top:12px;font-size:16px;line-height:1.55;text-align:center;border-left:0}
+ .go.acts{order:5;margin-top:14px;gap:12px;display:grid;grid-template-columns:1fr 1fr}
+ .go.acts>button{min-height:56px;height:100%;font-size:17px;white-space:nowrap;padding:8px 6px;line-height:1.35}
+ .go.acts #copy{grid-column:1/-1;font-size:20px}
+ .prev{order:6}.rv{order:7;margin-top:16px}.fixsub{order:0}
+ .good,.todo{margin-top:16px}
+ .sh{margin-bottom:10px}.sh h2{font-size:21px;line-height:1.4}
+ .good ul{list-style:none;padding:0}.good li{margin:0;padding:9px 0 9px 32px;position:relative;line-height:1.5}
+ .good li::before{content:"✓";position:absolute;left:4px;color:var(--pass);font-weight:700}
+ .good li b{font-weight:500}.good li br,.good li .note,#goodm{display:none}
+ .todo ol{padding-left:0;list-style:none;counter-reset:t}
+ .todo li{counter-increment:t;margin:0;padding:13px 0 13px 42px;position:relative;border-top:1px solid var(--line);line-height:1.5}
+ .todo li:first-child{border-top:0}
+ .todo li::before{content:counter(t);position:absolute;left:0;top:13px;width:30px;height:30px;border-radius:50%;background:var(--sunbg);color:var(--sunink);display:grid;place-items:center;font-weight:700;font-size:16px}
+ .todo li b{font-weight:600}.todo li .adv{font-size:17px}.todo li .tst,.todo li button{display:none}
+ .todo li button+br{display:none}
+ .showall{margin:14px 4px 0}.showall label{display:none}.showall .note{font-size:17px}.showall .linkb{font-size:17px;min-height:48px}
+ #allbtn{display:block;width:100%;margin-top:18px;min-height:60px;font-size:19px;color:var(--mintd)}
+ #res:not(.all) #groups{display:none}
+ .grp{margin-top:16px;border-radius:18px}.grp>header{padding:12px 16px;gap:2px 12px}.grp>header small{margin-left:0;flex-basis:100%;font-size:16px}
+ .it{padding:14px 16px;gap:4px 12px}.it .t{line-height:1.5}.ev{line-height:1.6}
+ .st{font-size:16px}
+ #dropcard:has(+ #badbox:not([hidden])){display:none}
+ body.big .go.acts{grid-template-columns:1fr}
+ .endbar{display:grid;gap:12px;justify-content:stretch}
+ .hero{min-height:68px}
+ body[data-step="2"] #ext,body[data-step="2"] #addbox{display:none}
+ .vp.keep{display:block;text-align:center;font-size:16px;margin-top:8px}.endbar>button{width:100%;min-height:56px;font-size:18px;padding:8px}
+ .foot{font-size:16px;align-items:flex-start}
+ .fixsub .frow{gap:10px;margin:8px 0}.chip.sm{min-height:50px;font-size:17px}
+ .fixsub .go,.ext .go{gap:12px}
+ body.big main,body.big .hero .wrap{zoom:1.12}
+}
+@media(max-width:350px){.go.acts{grid-template-columns:1fr}.hero h1{font-size:22px}}
 </style>
 <meta property="og:title" content="ตรวจองค์ประกอบสื่อ DLTV อัตโนมัติ">
 <meta property="og:description" content="วางไฟล์โครงร่าง ชีตสตอรี่บอร์ด หรือ PDF จาก Canva แล้วรู้ทันทีว่าอะไรครบแล้ว อะไรควรเติม">
@@ -360,12 +437,12 @@ body.big main,body.big .hero .wrap{zoom:1.15}
 </head>
 <body>
 <header class="hero">
- <button type="button" class="tsz" id="tsz" aria-pressed="false" title="ขยายตัวหนังสือทั้งหน้า">ก+ ตัวหนังสือใหญ่</button>
+ <button type="button" class="tsz" id="tsz" aria-pressed="false" title="ขยายตัวหนังสือทั้งหน้า" aria-label="ขยายตัวหนังสือทั้งหน้า"><span class="dk">ก+ ตัวหนังสือใหญ่</span><span class="mb">ก+</span></button>
  <div class="wrap">
   <div>
    <div class="badge"><i>✓</i>DLTV · เครื่องตรวจสื่ออัตโนมัติ</div>
-   <h1>ตรวจองค์ประกอบสื่ออัตโนมัติ</h1>
-   <p>วางไฟล์ ตรวจอัตโนมัติ รู้ทันทีว่าควรเพิ่มอะไร · ไม่ต้องเลือกวิชาหรือชั้น ระบบดูให้เอง</p>
+   <h1><span class="dk">ตรวจองค์ประกอบสื่ออัตโนมัติ</span><span class="mb">ตรวจสื่อ DLTV อัตโนมัติ</span></h1>
+   <p><span class="dk">วางไฟล์ ตรวจอัตโนมัติ รู้ทันทีว่าควรเพิ่มอะไร · ไม่ต้องเลือกวิชาหรือชั้น ระบบดูให้เอง</span><span class="mb">เลือกไฟล์ แล้วรอดูผลได้เลย</span></p>
    <div class="steps" id="steps"><span class="on" data-s="1"><b>1</b>วางไฟล์</span><span data-s="2"><b>2</b>ระบบตรวจให้</span><span data-s="3"><b>3</b>ดูผล</span></div>
   </div>
   <svg class="owl" viewBox="0 0 200 200" aria-hidden="true">
@@ -393,7 +470,8 @@ body.big main,body.big .hero .wrap{zoom:1.15}
   <label class="drop big" id="d1" for="f1">
    <svg viewBox="0 0 64 64" fill="none"><path d="M16 8h22l12 12v34a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" fill="var(--soft)" stroke="var(--mint)" stroke-width="3"/><path d="M38 8v12h12" stroke="var(--mint)" stroke-width="3"/><path d="M31 46V28M23 35l8-8 8 8" stroke="var(--mintd)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
    <b>ลากไฟล์มาวางตรงนี้ หรือกดเพื่อเลือกไฟล์</b>
-   <small><span>ไฟล์โครงร่าง (Word)</span> · <span>ชีตสตอรี่บอร์ด (Excel / Google Sheet)</span> · <span>PDF แอนิเมติกจาก Canva</span></small>
+   <small class="mb">ใช้ได้กับ Word · Excel · PDF</small>
+   <small class="dk"><span>ไฟล์โครงร่าง (Word)</span> · <span>ชีตสตอรี่บอร์ด (Excel / Google Sheet)</span> · <span>PDF แอนิเมติกจาก Canva</span></small>
    <small class="sub"><span>อยากให้เทียบกับโครงร่างด้วย</span> <span>วางพร้อมกัน 2 ไฟล์ได้เลย</span></small>
   </label>
   <input type="file" id="f1" multiple accept=".docx,.xlsx,.xls,.csv,.pdf,.txt">
@@ -447,16 +525,16 @@ body.big main,body.big .hero .wrap{zoom:1.15}
     <div class="kicker">ผลตรวจอัตโนมัติ</div>
     <h2 id="vh"></h2>
     <p id="vp" class="vp"></p>
-    <p class="disc">ผลนี้ช่วยดูเบื้องต้นจากตัวหนังสือในไฟล์ <b>ไม่ใช่ผลตัดสินของกรรมการ</b> · ภาพ เสียง และความถูกต้องของเนื้อหา ท่านยังต้องดูเอง</p>
+    <p class="disc"><span class="dk">ผลนี้ช่วยดูเบื้องต้นจากตัวหนังสือในไฟล์ <b>ไม่ใช่ผลตัดสินของกรรมการ</b> · ภาพ เสียง และความถูกต้องของเนื้อหา ท่านยังต้องดูเอง</span><span class="mb">ผลเบื้องต้นจากตัวหนังสือในไฟล์ <b>ไม่ใช่ผลตัดสินของกรรมการ</b></span></p>
     <div class="meter" id="meter"></div>
     <div class="counts" id="counts"></div>
     <div class="found" id="found"></div>
     <div class="fixsub" id="fixsub" hidden><div id="fixchips"></div><div class="go" style="margin-top:8px"><button class="main" id="fixgo" style="font-size:18px;padding:10px 24px">ตรวจใหม่ตามที่เลือก</button><button id="fixno">ปิด</button></div></div>
-    <details class="rv" id="rv"><summary>✍️ ใส่ชื่อผู้ตรวจ และความเห็นของท่าน (ไม่บังคับ)</summary>
+    <details class="rv" id="rv"><summary>✍️ <span class="dk">ใส่ชื่อผู้ตรวจ และความเห็นของท่าน (ไม่บังคับ)</span><span class="mb">ใส่ชื่อผู้ตรวจ (ไม่บังคับ)</span></summary>
      <div class="row2"><input type="text" id="rvname" placeholder="ชื่อผู้ตรวจ เช่น อ.สมชาย"><input type="text" id="rvnote" placeholder="ความเห็นเพิ่มเติม"></div>
      <p class="note" style="margin-bottom:8px">ชื่อและความเห็นจะติดไปกับข้อความ LINE และใบพิมพ์</p></details>
     <p class="rvline" id="rvline"></p>
-    <div class="go acts"><button class="main" id="copy">📋 คัดลอกผลไปส่งใน LINE</button><button id="print">📄 บันทึกเป็น PDF</button><button id="again">ตรวจไฟล์ใหม่</button></div>
+    <div class="go acts"><button class="main" id="copy">📋 <span class="dk">คัดลอกผลไปส่งใน LINE</span><span class="mb">คัดลอกผลส่ง LINE</span></button><button id="print">📄 <span class="dk">บันทึกเป็น PDF</span><span class="mb">บันทึก PDF</span></button><button id="again"><span class="mb">📂 </span>ตรวจไฟล์ใหม่</button></div>
     <p class="prev" id="prev" hidden></p>
    </div>
   </div>
@@ -469,8 +547,9 @@ body.big main,body.big .hero .wrap{zoom:1.15}
 
   <div class="card words" id="words" hidden><div class="sh"><span class="n">ก</span><h2>คำที่ควรดูอีกครั้ง</h2></div><p class="note">คำที่อาจสะกดผิด หรือยากเกินวัยเด็ก (ระบบตรวจแล้วว่ามีอยู่ในไฟล์จริง)</p><ul id="wordl"></ul></div>
   <div class="showall"><label><input type="checkbox" id="onlymiss"> แสดงเฉพาะข้อที่ยังไม่ครบ</label> <span class="note" id="fnote"></span></div>
+  <button type="button" id="allbtn" aria-expanded="false"></button>
   <div id="groups"></div>
-  <div class="go endbar"><button class="main" id="copy2">📋 คัดลอกผลไปส่งใน LINE</button><button id="print2">📄 บันทึกเป็น PDF</button><button id="totop">⬆️ กลับขึ้นไปดูสรุป</button></div>
+  <div class="go endbar"><button class="main" id="copy2">📋 คัดลอกผลส่ง LINE</button><button id="print2">📄 บันทึกเป็น PDF</button><button id="totop">⬆️ กลับขึ้นไปดูสรุป</button></div>
   <div class="foot"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="var(--sun)"/><path d="M20 11v11M20 27v2" stroke="#173042" stroke-width="3.5" stroke-linecap="round"/></svg><span>นี่คือการตรวจเบื้องต้นแบบอัตโนมัติจากตัวหนังสือในไฟล์ ภาพ เสียง และความถูกต้องของเนื้อหายังต้องดูจากคลิปจริง</span></div>
  </section>
 
@@ -657,7 +736,7 @@ ${rdoc?`\n===== ไฟล์โครงร่างไว้เทียบ: ${
 }
 function fromAI(r){
  const d={...det};
- d.sure={...(det.sure||{})};if(r){if(r.subject&&SUBJ[r.subject]){if(d.subj===r.subject)d.sure.subj=true;d.subj=r.subject}if(/^ป\.[1-6]$/.test(r.grade||'')){if(d.grade===r.grade)d.sure.grade=true;d.grade=r.grade}if(STAGE[r.stage]){if(d.stage===r.stage)d.sure.stage=true;d.stage=r.stage}d.words=Array.isArray(r.words)?r.words.slice(0,8):[];d.title=r.title||'';if(r.related===false&&!force){d.related=false;d.reason=r.reason||''}else d.related=true}
+ d.sure={...(det.sure||{})};if(r){if(!d.user&&r.subject&&SUBJ[r.subject]){if(d.subj===r.subject)d.sure.subj=true;d.subj=r.subject}if(!d.user&&/^ป\.[1-6]$/.test(r.grade||'')){if(d.grade===r.grade)d.sure.grade=true;d.grade=r.grade}if(!d.user&&STAGE[r.stage]){if(d.stage===r.stage)d.sure.stage=true;d.stage=r.stage}d.words=Array.isArray(r.words)?r.words.slice(0,8):[];d.title=r.title||'';if(r.related===false&&!force){d.related=false;d.reason=r.reason||''}else d.related=true}
  return d;
 }
 function applyAI(L,r){
@@ -673,12 +752,15 @@ function applyAI(L,r){
 }
 
 // ---------- flow ----------
-function step(n){for(const s of $('steps').children){const k=+s.dataset.s;s.className=k===n?'on':k<n?'done':''}}
+const PH=()=>matchMedia('(max-width:640px)').matches;
+function setAll(on){$('res').classList.toggle('all',on);const b=$('allbtn');b.setAttribute('aria-expanded',on);b.textContent=on?'▴ ซ่อนรายการทั้งหมด':`▾ ดูผลครบทุกข้อ (${last?last.out.length:''} ข้อ)`}
+function step(n){document.body.dataset.step=n;for(const s of $('steps').children){const k=+s.dataset.s;s.className=k===n?'on':k<n?'done':''}}
 const TIPS=['รู้ไหม? คลิปที่ดีควร<b>สอนเรื่องเดียว</b>ให้จบในคลิป เด็กจำได้ง่ายกว่า','รู้ไหม? <b>Learning Gap</b> คือจุดที่เด็กมักเข้าใจผิด ถ้าบอกไว้ ครูจะช่วยเด็กได้ตรงจุด','รู้ไหม? ควร<b>เว้นเวลาให้เด็กหยุดคิด</b>ก่อนเฉลย อย่างน้อย 8–10 วินาที','รู้ไหม? ภาพ เสียง และตัวหนังสือที่<b>ตรงกัน</b> ช่วยให้เด็กไม่สับสน','รู้ไหม? ระบบนี้<b>ไม่ตัดสินแทนกรรมการ</b> แค่ช่วยหาว่ามีหรือยังไม่มี','รู้ไหม? ถ้าวาง<b>โครงร่างคู่กับสตอรี่บอร์ด</b> ระบบจะเทียบให้ว่าตรงกันไหม'];
 const HOOT=['ฮู้ว! 🦉','กำลังส่องอยู่นะ 🔍','อีกนิดเดียว ✨','อ่านละเอียดทุกบรรทัด 📄','ขอบคุณที่รอนะ 💛'];
 let G={hold:0,tipT:0,spotT:0,bubT:0,tiles:[],spot:0,ti:0};
 function wbubble(t){const b=$('wbub');b.textContent=t;b.classList.add('on');clearTimeout(G.bubT);G.bubT=setTimeout(()=>b.classList.remove('on'),1600)}
 function working(on,i){
+ if(on)step(2);
  $('work').hidden=!on;$('d1').hidden=on;$('mode').hidden=on;
  if(!on){clearInterval(G.tipT);clearInterval(G.spotT);G.tipT=G.spotT=0;$('wfast').hidden=true;return}
  for(let k=1;k<=3;k++)$('w'+k).className=k<i?'ok':k===i?'now':'';
@@ -749,12 +831,13 @@ function render(out,summary,how,note){
  const lv=n.missing?'red':(n.partial||n.look)?'yellow':'green';
  $('light').className='light '+lv;
  $('vh').textContent=lv==='green'?`ครบตามเงื่อนไขที่ตรวจได้ทั้ง ${n.pass} ข้อ`:n.missing?`มีแล้ว ${n.pass+n.partial} จาก ${use.length} ข้อ · ยังต้องเพิ่มอีก ${n.missing} ข้อ`:n.partial?`องค์ประกอบสำคัญมีแล้ว · เติมรายละเอียดอีก ${n.partial} ข้อจะสมบูรณ์ขึ้น`:`พบครบ ${n.pass} ข้อที่ตรวจได้ · อีก ${n.look} ข้อให้ผู้ตรวจดูเอง`;
- $('vp').textContent=[summary,note,how==='kw'?'ตรวจแบบหาคำสำคัญ (ไม่มี AI) ข้อที่มีเครื่องหมาย ❔ ให้คนดูเอง':''].filter(Boolean).join(' · ');
+ if(PH()&&lv!=='green')$('vh').textContent=n.missing+n.partial?`มีแล้ว ${n.pass} ข้อ ควรเติมอีก ${n.missing+n.partial} ข้อ`:`มีแล้ว ${n.pass} ข้อ อีก ${n.look} ข้อให้ท่านดูเอง`;
+ $('vp').textContent=[summary,note,how==='kw'?'ตรวจแบบหาคำสำคัญ (ไม่มี AI) ข้อที่มี ❔ ให้ท่านดูเอง':''].filter(Boolean).join(' · ');$('vp').classList.toggle('keep',how==='kw'||!!note);
  const w=k=>use.length?n[k]/use.length*100:0;
  $('meter').innerHTML=`<i class="m-pass" style="width:${w('pass')}%"></i><i class="m-partial" style="width:${w('partial')}%"></i><i class="m-missing" style="width:${w('missing')}%"></i>`;
- $('counts').innerHTML=['pass','partial','missing','media','nocmp','look'].filter(k=>n[k]).map(k=>`<span class="c-${k}" role="button" tabindex="0" data-f="${k}" title="กดเพื่อดูเฉพาะข้อนี้">${SL[k][0]} ${SL[k][1]} ${n[k]}</span>`).join('');
+ $('counts').innerHTML=['pass','partial','missing','media','nocmp','look'].filter(k=>n[k]).map(k=>`<span class="c-${k}" role="button" tabindex="0" data-f="${k}" title="กดเพื่อดูเฉพาะข้อนี้"><span class="dk">${SL[k][0]} ${SL[k][1]} ${n[k]}</span><span class="mb"><b>${n[k]}</b>${SL[k][0]} ${SL[k][1]}</span></span>`).join('');
  const sv=det.sure||{},tag=(ok,v,miss)=>v?`<span class="dtag${ok?'':' guess'}">${ok?'':'น่าจะเป็น '}${v}</span>`:`<span class="dtag guess">${miss}</span>`;
- $('found').innerHTML=`ระบบอ่านได้ว่าเป็น: ${tag(sv.subj,det.subj&&SUBJ[det.subj],'ไม่ทราบวิชา')} ${tag(sv.grade,det.grade,'ไม่ทราบชั้น')} ${tag(sv.stage,STAGE[det.stage],'ไม่ทราบประเภทงาน')}${det.title?' · '+esc(det.title):''}<br><span class="note">ไฟล์ ${esc(main.name)}${ref?' · เทียบกับ '+esc(ref.name):''}${main.thin?' · ⚠️ ไฟล์นี้มีตัวหนังสือน้อย ผลอาจไม่ครบ':''}</span> <br><button type="button" class="fixbtn" id="fixme">✏️ วิชา / ชั้น / ประเภทงานไม่ถูก? กดแก้</button>`;
+ $('found').innerHTML=`<span class="dk">ระบบอ่านได้ว่าเป็น: </span>${tag(sv.subj,det.subj&&SUBJ[det.subj],'ไม่ทราบวิชา')} ${tag(sv.grade,det.grade,'ไม่ทราบชั้น')} ${tag(sv.stage,STAGE[det.stage],'ไม่ทราบประเภทงาน')}${det.title?' · '+esc(det.title):''}<br><span class="note">ไฟล์ ${esc(main.name)}${ref?' · เทียบกับ '+esc(ref.name):''}${main.thin?' · ⚠️ ไฟล์นี้มีตัวหนังสือน้อย ผลอาจไม่ครบ':''}</span> <br><button type="button" class="fixbtn" id="fixme">✏️ <span class="dk">วิชา / ชั้น / ประเภทงานไม่ถูก? กดแก้</span><span class="mb">วิชาหรือชั้นไม่ถูก กดแก้</span></button>`;
  $('fixsub').hidden=true;
  const key=[det.subj,det.grade,det.stage,(det.title||'')].join('|'),cur={miss:n.missing,part:n.partial,pass:n.pass};
  $('prev').hidden=true;if(prevRun&&prevRun.key===key&&prevRun.name!==main.name){$('prev').hidden=false;$('prev').textContent=`${cur.pass>prevRun.pass?'📈 พัฒนาขึ้นจากไฟล์ก่อน':'เทียบกับไฟล์ก่อน'} (${prevRun.name}): มีแล้ว ${prevRun.pass} → ${cur.pass} ข้อ · มีแล้วบางส่วน ${prevRun.part} → ${cur.part} ข้อ · ยังไม่พบ ${prevRun.miss} → ${cur.miss} ข้อ`}
@@ -766,23 +849,24 @@ function render(out,summary,how,note){
  $('good').hidden=!good.length;$('goodh').textContent=`จุดที่ทำได้ดีแล้ว (${good.length} ข้อ)`;
  $('goodl').innerHTML=gs.map(x=>`<li><b>${esc(x.t)}</b>${x.evidence?`<br><span class="note">เจอในไฟล์: “${esc(x.evidence)}”</span>`:''}</li>`).join('');
  $('goodm').textContent=good.length>gs.length?`และอีก ${good.length-gs.length} ข้อ ดูได้ในรายการด้านล่าง`:'';
- $('todol').innerHTML=todo.map(x=>`<li><b>${esc(x.t)}</b> <span class="note">(${SL[x.status][1]})</span>${x.advice?`<br><span class="note">${esc(x.advice)}</span>`:''}<br><button type="button" data-go="${esc(x.id)}">ดูรายละเอียดข้อนี้ ↓</button></li>`).join('');
+ $('todol').innerHTML=todo.map(x=>`<li><b>${esc(x.t)}</b> <span class="note tst">(${SL[x.status][1]})</span>${x.advice?`<br><span class="note adv">${esc(x.advice)}</span>`:''}<br><button type="button" data-go="${esc(x.id)}">ดูรายละเอียดข้อนี้ ↓</button></li>`).join('');
  $('groups').innerHTML=['micro','core','grade','subj','stage','own'].map(g=>{const rows=out.filter(x=>x.grp===g);if(!rows.length)return'';
   const title=g==='subj'?GRP[g]+' · '+SUBJ[det.subj]:g==='grade'?GRP[g]+' '+(det.grade||''):g==='stage'?GRP[g]+' · '+STAGE[det.stage]:GRP[g];
   const ok=rows.filter(x=>x.status==='pass').length,cn=rows.filter(x=>['pass','partial','missing'].includes(x.status)).length;
   return `<section class="grp"><header><h3>${esc(title)}</h3><small>${cn?`มีแล้ว ${ok} จาก ${cn}`:''}${rows.length>cn&&cn?` · ให้คนดูอีก ${rows.length-cn}`:''}</small></header>`+rows.map(x=>`<div class="it s-${x.status}" data-id="${esc(x.id)}"><span class="si" title="${SL[x.status][1]}">${SL[x.status][0]}</span><div><div class="t">${esc(x.t)}${x.from?` <span class="tag">${esc(x.from)}</span>`:''}</div><div class="st">${SL[x.status][1]}</div>${x.evidence?`<div class="ev">${x.near?'ใกล้เคียงข้อความในไฟล์ (AI สรุปมา ควรดูซ้ำ)':'เจอในไฟล์'}: <q>${esc(x.evidence)}</q>${x.where?' · '+esc(x.where):''}</div>`:''}${x.advice?`<div class="ev">${x.status==='missing'||x.status==='partial'?'ควรเพิ่ม: ':''}${esc(x.advice)}</div>`:''}</div></div>`).join('')+'</section>'}).join('');
- $('onlymiss').checked=false;only='';filterRows();
- $('res').hidden=false;$('badbox').hidden=true;step(3);$('dropcard').classList.add('compact');$('d1').querySelector('b').textContent=matchMedia('(pointer:coarse)').matches?'แตะเพื่อตรวจไฟล์อื่น':'ตรวจไฟล์อื่น: ลากไฟล์มาวาง หรือกดเลือกไฟล์';$('res').scrollIntoView({behavior:'smooth',block:'start'});
+ $('onlymiss').checked=false;only='';filterRows();setAll(false);
+ $('res').hidden=false;$('badbox').hidden=true;step(3);$('dropcard').classList.add('compact');$('d1').querySelector('b').textContent=matchMedia('(pointer:coarse)').matches?(PH()?'📂 เลือกไฟล์':'แตะเพื่อตรวจไฟล์อื่น'):'ตรวจไฟล์อื่น: ลากไฟล์มาวาง หรือกดเลือกไฟล์';$('res').scrollIntoView({behavior:'smooth',block:'start'});
 }
 let only='';function filterRows(){const on=$('onlymiss').checked;if(on)only='';$('fnote').innerHTML=only?`กำลังดูเฉพาะ “${SL[only][1]}” <button class="linkb" id="fall">ดูทั้งหมด</button>`:'';document.querySelectorAll('#groups .it').forEach(r=>r.hidden=only?!r.classList.contains('s-'+only):on&&!(r.classList.contains('s-missing')||r.classList.contains('s-partial')));document.querySelectorAll('#groups .grp').forEach(g=>g.hidden=on&&![...g.querySelectorAll('.it')].some(r=>!r.hidden))}
 $('onlymiss').addEventListener('change',filterRows);
-$('counts').addEventListener('click',e=>{const c=e.target.closest('[data-f]');if(!c)return;only=only===c.dataset.f?'':c.dataset.f;$('onlymiss').checked=false;filterRows();$('groups').scrollIntoView({behavior:'smooth',block:'start'})});
+$('counts').addEventListener('click',e=>{const c=e.target.closest('[data-f]');if(!c)return;only=only===c.dataset.f?'':c.dataset.f;$('onlymiss').checked=false;filterRows();setAll(true);$('groups').scrollIntoView({behavior:'smooth',block:'start'})});
+$('allbtn').addEventListener('click',()=>{const on=!$('res').classList.contains('all');only='';filterRows();setAll(on);$('allbtn').scrollIntoView({behavior:'smooth',block:on?'start':'center'})});
 $('res').addEventListener('click',e=>{if(e.target.id==='fall'){only='';filterRows()}});
 
 $('res').addEventListener('click',e=>{
- if(e.target.id==='fixme'){const box=$('fixsub');box.hidden=!box.hidden;if(box.hidden)return;pick={subj:det.subj,grade:det.grade,stage:det.stage};drawFix();box.scrollIntoView({behavior:'smooth',block:'nearest'});return}
+ if(e.target.closest('#fixme')){const box=$('fixsub');box.hidden=!box.hidden;if(box.hidden)return;pick={subj:det.subj,grade:det.grade,stage:det.stage};drawFix();box.scrollIntoView({behavior:'smooth',block:'nearest'});return}
  if(e.target.id==='fixno'){$('fixsub').hidden=true;return}
- if(e.target.id==='fixgo'){Object.assign(det,pick);det.sure={subj:true,grade:true,stage:true};det.related=true;force=true;$('fixsub').hidden=true;$('res').hidden=true;$('dropcard').scrollIntoView({behavior:'smooth',block:'start'});run();return}
+ if(e.target.id==='fixgo'){Object.assign(det,pick);det.user=true;det.sure={subj:true,grade:true,stage:true};det.related=true;force=true;$('fixsub').hidden=true;$('res').hidden=true;$('dropcard').scrollIntoView({behavior:'smooth',block:'start'});run();return}
  const c=e.target.closest('#fixchips .chip');if(c){pick[c.dataset.k]=c.dataset.v;drawFix();return}
  const g=e.target.closest('[data-go]');if(g){only='';$('onlymiss').checked=false;filterRows();const r=document.querySelector(`#groups .it[data-id="${CSS.escape(g.dataset.go)}"]`);if(r){r.scrollIntoView({behavior:'smooth',block:'center'});r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash')}return}
 });
@@ -792,12 +876,12 @@ function drawFix(){const ch=(k,v,l)=>`<button type="button" class="chip sm" data
 $('badnew').addEventListener('click',()=>$('f1').click());
 $('badgo').addEventListener('click',()=>{force=true;if(!det&&main)det=detect(main.name,main.text);det.related=true;$('badbox').hidden=true;run()});
 const doPrint=()=>makePdf();$('print').addEventListener('click',doPrint);$('print2').addEventListener('click',doPrint);
-$('copy2').addEventListener('click',()=>$('copy').click());
+$('copy2').addEventListener('click',()=>{$('copy').click();setTimeout(()=>{const t=$('copy').textContent;if(/✓/.test(t)){$('copy2').textContent=t;setTimeout(()=>$('copy2').textContent='📋 คัดลอกผลส่ง LINE',3000)}},300)});
 $('totop').addEventListener('click',()=>$('verdict').scrollIntoView({behavior:'smooth',block:'start'}));
 const RVK='dltv_qc_reviewer';try{$('rvname').value=localStorage.getItem(RVK)||''}catch{}
 $('rvname').addEventListener('change',()=>{try{localStorage.setItem(RVK,$('rvname').value.trim())}catch{}});
 function rvLine(){const n=$('rvname').value.trim(),c=$('rvnote').value.trim(),d=new Date();$('rvline').textContent=[`ตรวจเมื่อ ${d.toLocaleString('th-TH')}`,n?'ผู้ตรวจ: '+n:'',c?'ความเห็น: '+c:'',VER].filter(Boolean).join(' · ')}
-const TSK='dltv_qc_big';function setBig(on){document.body.classList.toggle('big',on);$('tsz').setAttribute('aria-pressed',on);$('tsz').textContent=on?'ก ตัวหนังสือปกติ':'ก+ ตัวหนังสือใหญ่';try{localStorage.setItem(TSK,on?'1':'')}catch{}}
+const TSK='dltv_qc_big';function setBig(on){document.body.classList.toggle('big',on);$('tsz').setAttribute('aria-pressed',on);$('tsz').innerHTML=on?'<span class="dk">ก ตัวหนังสือปกติ</span><span class="mb">ก−</span>':'<span class="dk">ก+ ตัวหนังสือใหญ่</span><span class="mb">ก+</span>';try{localStorage.setItem(TSK,on?'1':'')}catch{}}
 $('tsz').addEventListener('click',()=>setBig(!document.body.classList.contains('big')));try{if(localStorage.getItem(TSK))setBig(true)}catch{}
 $('again').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});$('f1').click()});
 const d1=$('d1');
@@ -833,14 +917,13 @@ async function makePdf(){if(!last)return;const ov=$('ov');ov.hidden=false;$('ovt
   pages.forEach((c,i)=>{if(i)pdf.addPage();pdf.addImage(c.toDataURL('image/jpeg',.9),'JPEG',0,0,210,297)});
   const fn=`ผลตรวจ_${(main.name||'ไฟล์').replace(/\.[^.]+$/,'')}.pdf`;
   try{pdf.save(fn);ov.hidden=true;flashBtn('บันทึกแล้ว ✓');return}catch(e){}
-  
   if(dls){try{const r=await dls.save({filename:fn,data:pdf.output('blob')});ov.hidden=true;$('ovm').textContent='';flashBtn('บันทึกแล้ว ✓');return}catch(e){if(e&&e.code==='declined'){ov.hidden=true;return}if(e&&e.code==='rate_limited'){$('ovt').textContent='มีหน้าต่างบันทึกเปิดอยู่แล้ว';$('ovm').textContent='กรุณากดยืนยันในหน้าต่างนั้น หรือรอสักครู่แล้วลองใหม่';return}}}
   // ใช้บันทึกไฟล์ไม่ได้ในหน้านี้: แสดงเป็นรูปให้บันทึกเอง
   $('ovt').textContent='ผลตรวจพร้อมแล้ว';$('ovm').textContent='หน้านี้บันทึกไฟล์ให้อัตโนมัติไม่ได้ · คอมพิวเตอร์: คลิกขวาที่รูป แล้วเลือก “บันทึกรูปภาพ” · มือถือ: แตะค้างที่รูป แล้วเลือก “บันทึกรูปภาพ” (หรือกด “คัดลอกผลไปส่งใน LINE” แทนก็ได้)';
   $('ovimg').innerHTML='';pages.forEach(c=>{const im=new Image();im.alt='ผลตรวจ';im.src=c.toDataURL('image/png');$('ovimg').appendChild(im)});
  }catch(e){$('ovt').textContent='ทำไฟล์ PDF ไม่สำเร็จ';$('ovm').textContent='ลองกดอีกครั้ง หรือใช้ “คัดลอกผลไปส่งใน LINE” แทน';}
 }
-function flashBtn(t){for(const id of['print','print2']){const b=$(id);b.textContent=t;setTimeout(()=>b.textContent='📄 บันทึกเป็น PDF',3000)}}
+function flashBtn(t){for(const id of['print','print2']){const b=$(id);b.textContent=t;setTimeout(()=>b.textContent=PH()?'📄 บันทึก PDF':'📄 บันทึกเป็น PDF',3000)}}
 $('ovx').addEventListener('click',()=>$('ov').hidden=true);
 $('ov').addEventListener('click',e=>{if(e.target.id==='ov')$('ov').hidden=true});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('ov').hidden=true});
@@ -849,7 +932,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')$('ov').hidden=true}
 async function copyText(t,btn,label){try{await navigator.clipboard.writeText(t);btn.textContent='คัดลอกแล้ว ✓ วางใน LINE ได้เลย'}catch{const ta=document.createElement('textarea');ta.value=t;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch{}ta.remove();btn.textContent=ok?'คัดลอกแล้ว ✓':'คัดลอกไม่ได้'}setTimeout(()=>btn.textContent=label,3000)}
 $('copy').addEventListener('click',()=>{if(!last)return;const o=last.out,use=o.filter(x=>['pass','partial','missing'].includes(x.status)),todo=o.filter(x=>x.status==='missing'||x.status==='partial'),d=new Date();
  const t=[`📋 ผลตรวจอัตโนมัติ: ${det.subj?SUBJ[det.subj]:''} ${det.grade||''} · ${STAGE[det.stage]||''}`,`ไฟล์: ${main.name}`,`มีแล้ว ${use.filter(x=>x.status==='pass').length} จาก ${use.length} ข้อ · ${d.toLocaleDateString('th-TH')}`,'',...(o.some(x=>x.status==='pass')?['จุดที่ทำได้ดีแล้ว: '+o.filter(x=>x.status==='pass').slice(0,4).map(x=>x.t).join(' / ')+(o.filter(x=>x.status==='pass').length>4?' ฯลฯ':''),'']:[]),todo.length?'ข้อแนะนำเพื่อให้สมบูรณ์ขึ้น:':'ครบตามเงื่อนไขที่ตรวจได้ ✅',...todo.map((x,i)=>`${i+1}. ${x.t}${x.advice?' — '+x.advice:''}`),...(o.some(x=>x.status==='media')?['','ต้องดูจากคลิปจริง: '+o.filter(x=>x.status==='media').map(x=>x.t).join(' / ')]:[]),...($('rvname').value.trim()||$('rvnote').value.trim()?['',$('rvname').value.trim()?'ผู้ตรวจ: '+$('rvname').value.trim():'',$('rvnote').value.trim()?'ความเห็น: '+$('rvnote').value.trim():''].filter((x,i)=>i===0||x):[]),'',`(${VER} · ตรวจเบื้องต้นอัตโนมัติจากตัวหนังสือในไฟล์ ไม่ใช่ผลตัดสินของกรรมการ)`].join('\n');
- copyText(t,$('copy'),'📋 คัดลอกผลไปส่งใน LINE')});
+ copyText(t,$('copy'),PH()?'📋 คัดลอกผลส่ง LINE':'📋 คัดลอกผลไปส่งใน LINE')});
 
 // external AI
 $('cp').addEventListener('click',()=>{if(!main){$('extmsg').textContent='วางไฟล์ด้านบนก่อน';return}copyText(buildPrompt(main.text),$('cp'),'คัดลอกคำสั่ง')});
@@ -871,9 +954,9 @@ $('nadd').addEventListener('click',async()=>{const text=$('ntext').value.trim();
  if(!saved){o.local=true;o.id='l'+Date.now();own.push(o);saveLocal();drawOwn();$('nmsg').textContent='เพิ่มแล้ว ✓ (เก็บไว้ในเครื่องนี้)'}
  $('ntext').value='';$('nkw').value=''});
 own=loadLocal();drawOwn();
-if(matchMedia('(pointer:coarse)').matches){const b=$('d1').querySelector('b');b.textContent='แตะตรงนี้เพื่อเลือกไฟล์';$('d1').querySelector('.sub').innerHTML='<span>อยากให้เทียบกับโครงร่างด้วย</span> <span>เลือกพร้อมกัน 2 ไฟล์ได้เลย</span>'}
+if(matchMedia('(pointer:coarse)').matches){const b=$('d1').querySelector('b');b.textContent=PH()?'📂 เลือกไฟล์':'แตะตรงนี้เพื่อเลือกไฟล์';$('d1').querySelector('.sub').innerHTML='<span>เทียบกับโครงร่างได้</span> <span>โดยเลือก 2 ไฟล์พร้อมกัน</span>'}
 
-$('mode').textContent='พร้อมตรวจ · แบบหาคำสำคัญ (ถ้าต้องการให้ AI ช่วย ดูด้านล่างสุด)';
+$('mode').innerHTML='<span class="dk">พร้อมตรวจ · แบบหาคำสำคัญ (ถ้าต้องการให้ AI ช่วย ดูด้านล่างสุด)</span><span class="mb">พร้อมตรวจแล้ว</span>';
 setTimeout(()=>{if(!sample&&/กำลังเตรียม/.test($('mode').textContent))$('mode').textContent='พร้อมตรวจ · แบบหาคำสำคัญ'},8000);
 }
 </script>
