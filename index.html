@@ -361,7 +361,7 @@ body.big main,body.big .hero .wrap{zoom:1.15}
  .hero p{font-size:18px;margin-top:4px;line-height:1.5}
  body[data-step="2"] .hero p,body[data-step="3"] .hero p{display:none}
  .tsz{position:absolute;right:16px;top:8px;margin:0;min-height:48px;min-width:58px;padding:4px 12px;font-size:20px}
- main{padding-top:16px;padding-bottom:110px}
+ main.wrap{padding-top:16px;padding-bottom:110px}
  .card{padding:18px 16px;border-radius:20px}
  body[data-step="3"] #dropcard{display:none}
  .drop.big,#dropcard.compact .drop.big{flex-direction:column;min-height:0;padding:26px 14px 22px;gap:12px}
@@ -673,14 +673,16 @@ function items(d){
  return L;
 }
 function fixed(x){if(x.media)return{...x,status:'media',advice:'ไฟล์ PDF ไม่มีเสียงและการเคลื่อนไหว ต้องดูจากคลิปแอนิเมติก'};if(x.cmp&&!ref)return{...x,status:'nocmp',advice:'วางไฟล์โครงร่างพร้อมกันอีกไฟล์ เครื่องจะเทียบให้'};return null}
+// คำอังกฤษต้องตรงทั้งคำ (active ต้องไม่ไปตรงกับ interactive) ส่วนคำไทยหาแบบเดิม
+function kwAt(low,k){k=k.toLowerCase();const a=/^[a-z]/.test(k),z=/[a-z]$/.test(k);let i=-1;while((i=low.indexOf(k,i+1))>=0){const p=low[i-1]||'',q=low.slice(i+k.length,i+k.length+2);if(!(a&&/[a-z]/.test(p))&&!(z&&/^[a-z]/.test(q)&&!/^s(?![a-z])/.test(q)))return i}return -1}
 function kwCheck(L,text){
  const low=text.toLowerCase();
  return L.map(x=>{const f=fixed(x);if(f)return f;
   if(x.cmp)return{...x,status:'look',advice:'ให้คนเทียบกับโครงร่าง'};
   if(!x.kw.length)return{...x,status:'look',advice:''};
-  const hit=x.kw.filter(k=>low.includes(k.toLowerCase()));
+  const hit=x.kw.filter(k=>kwAt(low,k)>=0);
   if(!hit.length)return{...x,status:'missing',advice:'ไม่เจอคำที่เกี่ยวข้อง เช่น '+x.kw.slice(0,3).join(', ')};
-  const k=hit[0],i=low.indexOf(k.toLowerCase());
+  const k=hit[0],i=kwAt(low,k);
   return{...x,status:'pass',evidence:text.slice(Math.max(0,i-30),i+k.length+50).replace(/,{2,}/g,' ').replace(/\s+/g,' ').trim()};
  });
 }
